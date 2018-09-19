@@ -4,5 +4,5 @@
     1. [Simulate unidirectional TRPES](https://github.com/AnjaTRPES/TRPES-simulator/wiki/Simulate-unidirectional-TRPES)
     2. [Simulate bidirectional TRPES](https://github.com/AnjaTRPES/TRPES-simulator/wiki/Simulate-bidirectional-TRPES)
     3. [SVD analysis](https://github.com/AnjaTRPES/TRPES-simulator/wiki/SVD-analysis)
-    4. Fit 1-directional TRPES
+    4. [Fit unidirectional TRPES](https://github.com/AnjaTRPES/TRPES-simulator/wiki/Fit-1-directional-TRPES)
     5. Fit bidrectional TRPES 
