@@ -5,5 +5,5 @@
 The menu (1) offers the following functionalities: 
 * About: version of the TRPES simulator and contact info in case of problems
 * Settings:
-    * Switch the TRPES axis: as a default, the program will start with time(in ps) as the x-axis and energy (in eV) as the y-axis. This funcitonaliltz allows switching these two (only for representation purposes)
+    * Switch the TRPES axis: as a default, the program will start with time(in ps) as the x-axis and energy (in eV) as the y-axis. This functionality allows switching these two (only for representation purposes)
     * Use interpolated TRPES for fitting: In the case of wanting to fit experimental TRPES data where the time points are not evenly spaced, activating this setting uses an interpolated TRPES for extracting time-constants and fit parameters. 
