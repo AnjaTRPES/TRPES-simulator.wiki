@@ -9,7 +9,7 @@ In this wiki I will briefly comment on how to use the TRPES simulator as well as
 ##  `**Content:**`
 ***
 1. Requirements and installation
-2. General Overview of the TRPES simulator
+2. [General Overview of the TRPES simulator](https://github.com/AnjaTRPES/TRPES-simulator/wiki/General-overview-of-the-TRPES-Simulator)
 3. Detailed description of the five Widgets
     1. Simulate unidirectional TRPES
     2. Simulate bidirectional TRPES
