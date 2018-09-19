@@ -8,8 +8,9 @@ In this wiki I will briefly comment on how to use the TRPES simulator as well as
 
 ##  `**Content:**`
 ***
-1. General Overview of the TRPES simulator
-2. Detailed description of the five Widgets
+1. Requirements and installation
+2. General Overview of the TRPES simulator
+3. Detailed description of the five Widgets
     1. Simulate unidirectional TRPES
     2. Simulate bidirectional TRPES
     3. SVD analysis
