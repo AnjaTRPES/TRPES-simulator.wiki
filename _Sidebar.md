@@ -1,7 +1,7 @@
 1. [Requirements and Installation](https://github.com/AnjaTRPES/TRPES-simulator/wiki/Requierements-and-Installation)
 2. [General Overview of the TRPES simulator](https://github.com/AnjaTRPES/TRPES-simulator/wiki/General-overview-of-the-TRPES-Simulator)
 3. Detailed description of the five Widgets
-    1. Simulate unidirectional TRPES
+    1. [Simulate unidirectional TRPES](https://github.com/AnjaTRPES/TRPES-simulator/wiki/Simulate-unidirectional-TRPES)
     2. Simulate bidirectional TRPES
     3. SVD analysis
     4. Fit 1-directional TRPES
