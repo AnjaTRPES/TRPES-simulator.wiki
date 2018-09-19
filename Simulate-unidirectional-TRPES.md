@@ -14,3 +14,5 @@ These models can be combined with the offset options:
 
 
 ![subwidget PE, where the decay-associated-spectrum (DAS) of tau_2(state B) is displayed.](https://github.com/AnjaTRPES/TRPES-simulator/blob/master/images%20wiki/simulate%20uni-directional_energy.png)
+
+![](https://github.com/AnjaTRPES/TRPES-simulator/blob/master/images%20wiki/simulate%20uni-directional_time.png)
