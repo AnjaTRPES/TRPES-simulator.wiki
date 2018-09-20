@@ -1,5 +1,3 @@
-v. Fit bidrectional TRPES 
-
 In this widget one can do a global fit assuming that both lasers act as pump and probe respectively. For a good fit convergence it is paramount that the IRF and the time zero of pump/probe laser are determined independently (e.g. by measuring the TRPES of a non-resonant ionisation process)
 
 ![](https://github.com/AnjaTRPES/TRPES-simulator/blob/master/images%20wiki/Fit_bidirectional_1.png)
