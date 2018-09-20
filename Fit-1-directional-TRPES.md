@@ -1,5 +1,3 @@
-iv. Fit 1-directional TRPES
-
 In this widget one can do a global fit of TRPES spectra, provided only one laser acts as the pump laser.
 
 ![](https://github.com/AnjaTRPES/TRPES-simulator/blob/master/images%20wiki/Fit_unidirectional_1.png)
