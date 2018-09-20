@@ -1,5 +1,3 @@
-iii. SVD analysis
-
 ![](https://github.com/AnjaTRPES/TRPES-simulator/blob/master/images%20wiki/SVD%20analysis.png)
 
 This subwidget allows a SVD data analysis. It basically decomposes the TRPES matrix as a weighted sum of energy*times spectra. Please note that no kinetic model is implied! An SVD analysis is a purely mathematical model-for more details on this procedure see [1-3].
