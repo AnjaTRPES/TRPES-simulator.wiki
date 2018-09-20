@@ -4,7 +4,7 @@ Time-resolved photoelectron spectroscopy (TRPES) is a valuable tool to gain insi
 
 The TRPES simulator unifies five different functionalities: Simulating uni- and bi-directional TRPES (allowing one to test e.g. whether a hypothesised mechanism could be reasonably resolved with the employed laser's temporal width), SVD analysis (separating data from noise), and fitting of the experimental/simulated/SVD analysed data with a proposed mechanism; allowing one to extract time-constants.
 
-In this wiki I will briefly comment on how to use the TRPES simulator as well as the mathematical background for the different sections.
+In this wiki I will briefly comment on how to use the TRPES simulator.
 
 ##  `**Content:**`
 ***
