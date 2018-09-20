@@ -1,5 +1,3 @@
-1. General overview of the TRPES simulator
-
 ![General overview of the TRPES simulator. 1: Menu 2: the 5 main widgets](https://github.com/AnjaTRPES/TRPES-simulator/blob/master/images%20wiki/overview_general_1.png)
 
 The menu (1) offers the following functionalities: 
