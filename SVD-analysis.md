@@ -9,6 +9,6 @@ Following functionalities are implemented: With the buttons in (a), one can load
 
 
 
-[1]:http://web.mit.edu/be.400/www/SVD/Singular_Value_Decomposition.htm
-[2]:https://en.wikipedia.org/wiki/Singular-value_decomposition
+[1] http://web.mit.edu/be.400/www/SVD/Singular_Value_Decomposition.htm
+[2] https://en.wikipedia.org/wiki/Singular-value_decomposition
 [3]
