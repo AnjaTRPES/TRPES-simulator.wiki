@@ -9,6 +9,7 @@ The following functionalities are provided in respect to the upper picture:
 (a) These three buttons allow to transfer either the simulated unidirectional TRPES, the reconstructed TRPES from the SVD widget, or load an experimental TRPES. The data format for the experimental TRPES is explained in [ the SVD analysis.](https://github.com/AnjaTRPES/TRPES-simulator/wiki/SVD-analysis)
 
 In the subwidget TRPES:
+
 (b) Here the user can subtract a time-independent background (usually the time before pump-probe overlap).
 
 (c) Here the user can either select a subdataset (useful here in this example as there is no data above 3 eV). He could also invert the time-axis, as the fit supposes that the dynamic goes to the positive time-direction.
